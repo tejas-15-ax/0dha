@@ -5,3 +5,44 @@ body {
   color: #2b2b2b;
   font-family: system-ui, sans-serif;
 }
+.center {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search {
+  display: flex;
+  width: 90%;
+  max-width: 560px;
+  background: #fffdf8;
+  border: 1px solid #ddd6c6;
+  border-radius: 999px;
+  padding: 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  padding: 10px 16px;
+  font-size: 1rem;
+  color: #2b2b2b;
+}
+
+.search button {
+  border: none;
+  background: #2b2b2b;
+  color: #f5f1e8;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.search button:hover {
+  background: #444;
+}
